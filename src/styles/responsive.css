@@ -1,0 +1,605 @@
+/**
+ * Responsive Design CSS for Diagnosis Navigator
+ * Mobile-first approach with breakpoints for tablet and desktop
+ */
+
+/* ==================== Base Styles ==================== */
+
+/* Mobile First - Default (0-639px) */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ==================== Mobile Styles (0-639px) ==================== */
+
+@media (max-width: 639px) {
+  /* Layout adjustments */
+  .app {
+    padding: 0 8px;
+  }
+
+  /* Case Library - Mobile */
+  .case-library {
+    padding: 16px 0;
+  }
+
+  .case-card {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 16px;
+  }
+
+  .case-card h3 {
+    font-size: 16px;
+  }
+
+  .case-card p {
+    font-size: 13px;
+  }
+
+  /* Decision Tree Visual - Mobile */
+  .decision-tree-visual {
+    height: 200px !important;
+  }
+
+  .dt-node {
+    width: 60px !important;
+    height: 60px !important;
+    font-size: 10px !important;
+  }
+
+  .dt-node-text {
+    font-size: 9px !important;
+  }
+
+  /* Question Card - Mobile */
+  .question-card {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .question-card h2 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .question-card p {
+    font-size: 13px;
+  }
+
+  .options button {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .options button span {
+    font-size: 12px;
+  }
+
+  /* Progress Tracker - Mobile */
+  .progress-tracker {
+    border-radius: 12px;
+  }
+
+  .progress-tracker h3 {
+    font-size: 14px;
+  }
+
+  .progress-tracker .text-2xl {
+    font-size: 20px;
+  }
+
+  /* Navigation Controls - Mobile */
+  .navigation-controls {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .navigation-controls button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navigation-controls .text-sm {
+    font-size: 12px;
+  }
+
+  /* Explanation Modal - Mobile */
+  .explanation-modal {
+    padding: 16px;
+  }
+
+  .explanation-modal .max-w-2xl {
+    width: 100%;
+  }
+
+  .explanation-modal h2 {
+    font-size: 20px;
+  }
+
+  .explanation-modal p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Ending Card - Mobile */
+  .ending-card {
+    border-radius: 16px;
+    padding: 24px 16px;
+  }
+
+  .ending-card h2 {
+    font-size: 24px;
+  }
+
+  .ending-card h3 {
+    font-size: 16px;
+  }
+
+  /* Buttons - Mobile */
+  .btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  /* Loading States - Mobile */
+  .loading-spinner {
+    width: 32px;
+    height: 32px;
+    border-width: 3px;
+  }
+
+  .loading-text {
+    font-size: 13px;
+  }
+
+  /* Spacing - Mobile */
+  .px-4 {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .py-6 {
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .mb-4 {
+    margin-bottom: 16px !important;
+  }
+
+  .mb-6 {
+    margin-bottom: 24px !important;
+  }
+
+  /* Text adjustments */
+  .text-lg {
+    font-size: 16px !important;
+  }
+
+  .text-xl {
+    font-size: 18px !important;
+  }
+
+  .text-2xl {
+    font-size: 20px !important;
+  }
+
+  .text-3xl {
+    font-size: 24px !important;
+  }
+}
+
+/* ==================== Tablet Styles (640px-1023px) ==================== */
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Layout adjustments */
+  .app {
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Case Library - Tablet */
+  .case-library {
+    padding: 24px 0;
+  }
+
+  .case-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .case-card {
+    padding: 20px;
+  }
+
+  /* Decision Tree Visual - Tablet */
+  .decision-tree-visual {
+    height: 300px !important;
+  }
+
+  .dt-node {
+    width: 80px !important;
+    height: 80px !important;
+    font-size: 11px !important;
+  }
+
+  /* Question Card - Tablet */
+  .question-card h2 {
+    font-size: 22px;
+  }
+
+  /* Progress Tracker - Tablet */
+  .progress-tracker {
+    padding: 20px;
+  }
+
+  /* Navigation Controls - Tablet */
+  .navigation-controls {
+    padding: 20px;
+  }
+
+  /* Explanation Modal - Tablet */
+  .explanation-modal {
+    padding: 24px;
+  }
+
+  /* Ending Card - Tablet */
+  .ending-card {
+    padding: 32px;
+  }
+
+  /* Spacing */
+  .px-6 {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .py-8 {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+}
+
+/* ==================== Desktop Styles (1024px+) ==================== */
+
+@media (min-width: 1024px) {
+  /* Layout adjustments */
+  .app {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* Case Library - Desktop */
+  .case-library {
+    padding: 32px 0;
+  }
+
+  .case-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .case-card {
+    padding: 24px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .case-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  }
+
+  /* Decision Tree Visual - Desktop */
+  .decision-tree-visual {
+    height: 400px !important;
+  }
+
+  .dt-node {
+    width: 100px !important;
+    height: 100px !important;
+    font-size: 13px !important;
+  }
+
+  .dt-node-text {
+    font-size: 12px !important;
+  }
+
+  /* Question Card - Desktop */
+  .question-card {
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .question-card h2 {
+    font-size: 24px;
+  }
+
+  .options button {
+    transition: all 0.15s ease;
+  }
+
+  .options button:hover {
+    transform: translateX(4px);
+  }
+
+  /* Progress Tracker - Desktop */
+  .progress-tracker {
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Navigation Controls - Desktop */
+  .navigation-controls {
+    padding: 24px 32px;
+  }
+
+  /* Explanation Modal - Desktop */
+  .explanation-modal {
+    padding: 32px;
+    max-width: 600px;
+  }
+
+  .explanation-modal h2 {
+    font-size: 24px;
+  }
+
+  /* Ending Card - Desktop */
+  .ending-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+  }
+
+  /* Spacing */
+  .px-8 {
+    padding-left: 32px !important;
+    padding-right: 32px !important;
+  }
+
+  .py-10 {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+
+  /* Animations */
+  .animate-fade-in {
+    animation: fadeIn 0.15s ease-out;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.2s ease-out;
+  }
+}
+
+/* ====================高分辨率屏幕优化==================== */
+
+@media (min-width: 1440px) {
+  .app {
+    max-width: 1400px;
+  }
+
+  .case-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .question-card {
+    border-radius: 20px;
+  }
+
+  .explanation-modal {
+    max-width: 700px;
+  }
+}
+
+/* ====================倾屏适配==================== */
+
+@media (max-height: 600px) and (orientation: landscape) {
+  /* Landscape mode adjustments */
+  .case-library {
+    padding: 8px;
+  }
+
+  .case-card {
+    padding: 12px;
+    margin-bottom: 8px;
+  }
+
+  .case-card h3 {
+    font-size: 14px;
+  }
+
+  .decision-tree-visual {
+    height: 150px !important;
+  }
+
+  .navigation-controls {
+    flex-direction: row;
+    padding: 8px;
+  }
+
+  .navigation-controls button {
+    padding: 8px 16px;
+  }
+}
+
+/* ====================打印样式==================== */
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .case-library,
+  .case-card,
+  .question-card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+
+  .options button {
+    background: white;
+    border: 1px solid #ddd;
+    color: black;
+  }
+
+  .options button::after {
+    content: " [选择 " counter(options) "]";
+  }
+
+  .explanation-modal {
+    display: none;
+  }
+}
+
+/* ====================可访问性优化==================== */
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .question-card,
+  .case-card,
+  .progress-tracker {
+    border: 2px solid currentColor;
+  }
+
+  .options button {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support (if implemented) */
+@media (prefers-color-scheme: dark) {
+  /* Dark theme overrides */
+  body {
+    background-color: #111827;
+    color: #f9fafb;
+  }
+
+  .question-card,
+  .case-card,
+  .progress-tracker,
+  .explanation-modal {
+    background-color: #1f2937;
+    color: #f9fafb;
+    border-color: #374151;
+  }
+
+  .options button {
+    background-color: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+  }
+}
+
+/* ====================动画类==================== */
+
+/* Fade in */
+.animate-fade-in {
+  animation: fadeIn 0.15s ease-out;
+}
+
+/* Fade in up */
+.animate-fade-in-up {
+  animation: fadeInUp 0.2s ease-out;
+}
+
+/* Fade in down */
+.animate-fade-in-down {
+  animation: fadeInDown 0.2s ease-out;
+}
+
+/* Slide in left */
+.animate-slide-in-left {
+  animation: slideInLeft 0.2s ease-out;
+}
+
+/* Slide in right */
+.animate-slide-in-right {
+  animation: slideInRight 0.2s ease-out;
+}
+
+/* Pulse animation */
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Bounce animation */
+.animate-bounce-sm {
+  animation: bounce 1s infinite;
+}
+
+/* Loading states */
+.loading-content {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loading-text {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Hover effects for touch devices */
+@media (hover: hover) {
+  .options button:hover {
+    transform: translateX(4px);
+  }
+
+  .options button:active {
+    transform: translateX(2px);
+  }
+
+  .case-card:hover {
+    transform: translateY(-4px);
+  }
+}
